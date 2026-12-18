@@ -568,7 +568,7 @@ body {
 .world-wip-panel h2 {
     margin: 0;
     font-family: var(--font-heading);
-    font-size: clamp(72px, 18vw, 180px);
+    font-size: clamp(72px, 18vw, 60px);
     line-height: .78;
 }
 

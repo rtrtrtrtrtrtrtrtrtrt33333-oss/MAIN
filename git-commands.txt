@@ -54,7 +54,7 @@ git branch backup-before-history-reset
 git switch --orphan fresh-main
 git restore --source=backup-before-history-reset --worktree -- .
 git add -f -A
-git commit -m "anything you want"
+git commit -m "sadfgffdsds"
 git branch -M main
 git push --force origin main
 
