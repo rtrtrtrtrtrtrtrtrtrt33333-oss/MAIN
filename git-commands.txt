@@ -1,0 +1,68 @@
+GIT / GITHUB — MAINSITE
+=======================
+
+Обычный цикл работы:
+
+git status
+git add -A
+git commit -m "Short description of the changes"
+git push origin main
+
+
+Пример:
+
+git add -A
+git commit -m "Update gallery and navigation"
+git push origin main
+
+
+Коротко о командах:
+
+git status
+  Показывает, что изменилось. Запускай первой.
+
+git add -A
+  Подготавливает новые, изменённые и удалённые файлы к коммиту.
+
+git commit -m "..."
+  Создаёт локальную сохранённую версию. Текст в кавычках — описание.
+
+git push origin main
+  Загружает последний коммит в GitHub.
+
+
+Один конкретный файл:
+
+git add index.html
+git commit -m "Update homepage"
+git push origin main
+
+
+Важно:
+Не используй git reset --hard, если не уверена, что хочешь безвозвратно убрать изменения.
+
+
+ПОЛНОСТЬЮ НАЧАТЬ ИСТОРИЮ ЗАНОВО
+================================
+
+Это оставит в GitHub только один новый коммит. Старые коммиты исчезнут
+из ветки main. Сначала убедись, что git status не показывает важных
+несохранённых изменений.
+
+git status
+git branch backup-before-history-reset
+git switch --orphan fresh-main
+git restore --source=backup-before-history-reset --worktree -- .
+git add -f -A
+git commit -m "anything you want"
+git branch -M main
+git push --force origin main
+
+Пример с названием первого коммита:
+
+git commit -m "asdhakhd"
+
+Когда убедилась, что всё на GitHub работает, можно удалить локальную
+страховочную ветку:
+
+git branch -D backup-before-history-reset

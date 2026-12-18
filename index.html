@@ -1,0 +1,223 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RTRTRTRTRT</title>
+        <link rel="stylesheet" href="style.css">
+    <script src="navigation.js" defer></script>
+    <script src="gallery.js" defer></script>
+    <script src="music-data.js" defer></script>
+    <script src="music.js" defer></script>
+</head>
+<body>
+
+<nav class="top-nav">
+    <div class="nav-left">
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#characters">Characters</a>
+        <a href="#worlds">Worlds</a>
+    </div>
+
+    <div class="nav-right">
+        <a href="#about">About</a>
+    </div>
+</nav>
+
+<section class="site-hero archive-hero-main">
+    <div class="site-hero-medallion">
+        <img src="assets/banner/Profile.png" decoding="async" fetchpriority="high" alt="RTRTRTRTRT">
+    </div>
+
+    <div class="site-hero-copy">
+        <p>haiii welcome!!</p>
+        <h1>who the fuck am i</h1>
+        <span>✦ very very cool person ✦</span>
+        <span>Socials: <a href="">ARTIFGHT</a> | <a href="">TOYHOUSE</a></span>
+    </div>
+</section>
+<div class="layout archive-layout">
+
+    <aside class="sidebar site-main-sidebar">
+        <h3>Navigation</h3>
+        <a href="#home"><span class="sidebar-icon sidebar-icon-home"></span><span class="sidebar-label">Home</span></a>
+
+        <a href="#gallery"><span class="sidebar-icon sidebar-icon-gallery"></span><span class="sidebar-label">Gallery</span></a>
+        <a href="#characters"><span class="sidebar-icon sidebar-icon-characters"></span><span class="sidebar-label">Characters</span></a>
+        <a href="#worlds"><span class="sidebar-icon sidebar-icon-worlds"></span><span class="sidebar-label">Worlds</span></a>
+
+        <hr>
+
+        <h3>About</h3>
+
+        <p>
+            Personal website. Idk why it just looks sick
+        </p>
+    </aside>
+
+    <main id="site-content">
+        <section class="site-music" aria-labelledby="site-music-title">
+            <div class="music-images" aria-label="Music artwork">
+                <div class="music-artwork">
+                    <img src="assets/music/img1.png" id="music-image-1" alt="" width="150" height="150" decoding="async">
+                    <span class="music-artwork-placeholder" aria-hidden="true">✦</span>
+                </div>
+                <div class="music-artwork">
+                    <img src="assets/music/img2.png"id="music-image-2" alt="" width="150" height="150" decoding="async">
+                    <span class="music-artwork-placeholder" aria-hidden="true">✦</span>
+                </div>
+                <div class="music-artwork">
+                    <img src="assets/music/img3.png" id="music-image-3" alt="" width="150" height="150" decoding="async">
+                    <span class="music-artwork-placeholder" aria-hidden="true">✦</span>
+                </div>
+                <div class="music-artwork">
+                    <img src="assets/music/img4.png" id="music-image-4" alt="" width="150" height="150" decoding="async">
+                    <span class="music-artwork-placeholder" aria-hidden="true">✦</span>
+                </div>
+                <div class="music-artwork">
+                    <img src="assets/music/img5.png" id="music-image-5" alt="" width="150" height="150" decoding="async">
+                    <span class="music-artwork-placeholder" aria-hidden="true">✦</span>
+                </div>
+            </div>
+            <div class="site-music-info">
+                <p class="site-music-label">Theme music i guess</p>
+                <h2 id="site-music-title">Endless Desert</h2>
+                <p id="site-music-artist">Alto's Odyssey</p>
+                <p id="site-music-status" role="status"></p>
+            </div>
+            <div class="music-controls" role="group" aria-label="Music controls">
+                <button id="music-play" type="button" aria-label="Play music" disabled>&#9654;</button>
+                <div class="music-progress">
+                    <input id="music-seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Playback position" disabled>
+                    <div class="music-times"><span id="music-elapsed">0:00</span><span id="music-duration">0:00</span></div>
+                </div>
+                <label class="music-volume">Volume
+                    <input id="music-volume" type="range" min="0" max="1" step="0.01" value="0.4" aria-label="Volume">
+                </label>
+            </div>
+            <audio id="site-music-audio" preload="metadata" hidden></audio>
+        </section>
+        <nav class="section-switcher" aria-label="Page sections">
+            <a href="#home" aria-current="page">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#characters">Characters</a>
+            <a href="#worlds">Worlds</a>
+            <a href="#about">About</a>
+        </nav>
+        <div id="section-content">
+<section class="site-section archive-page" id="section-home" data-section="home" aria-label="Home">
+        <section class="archive-panel archive-overview-panel">
+            <div class="archive-section-heading">
+                <p>Overview</p>
+                <h2>HAIII WELCOME</h2>
+            </div>
+
+            <p>
+                this is uhh... like, the my homepage thing feel like at home brrr
+            </p>
+            <hr style="opacity: 0.2; width: 70%">
+            <p>
+                My interests are drawing, original character creation, worldbuilding, games and game development, 3D modeling, electronics and such, music and resently I tried making voicebanks on OpenUtau and I find myself enjoying it as well
+            </p>
+        </section>
+
+        <section class="archive-card-grid" aria-label="Main sections">
+            <a href="#gallery" class="archive-nav-card archive-nav-card-gallery">
+                <p>art here</p>
+                <h3>Gallery</h3>
+                <span>Artwork, sketches, concepts</span>
+            </a>
+            <a href="#characters" class="archive-nav-card archive-nav-card-characters">
+                <p>Character archive</p>
+                <h3>Characters</h3>
+                <span>Profiles and character pages.</span>
+            </a>
+            <a href="#worlds" class="archive-nav-card archive-nav-card-worlds">
+                <p>World archive</p>
+                <h3>Worlds</h3>
+                <span>Under construction.</span>
+            </a>
+        </section>
+    </section>
+<section class="site-section archive-page" id="section-gallery" data-section="gallery" aria-label="Gallery" hidden>
+        <section class="archive-panel">
+            <div class="archive-section-heading">
+                <p>welcome!</p>
+                <h2>Gallery</h2>
+            </div>
+        </section>
+
+        <section class="gallery-grid">
+            <article class="gallery-item">
+                <div class="gallery-image">
+                    <img src="assets/gallery/art1.jpg" decoding="async" alt="Artwork 1">
+                </div>
+                <div class="gallery-info">
+                    <p class="gallery-category">lorem ipsum</p>
+                    <p class="gallery-desc">lorem ipsum</p>
+                </div>
+            </article>
+
+            <article class="gallery-item">
+                <div class="gallery-image">
+                    <img src="assets/gallery/art2.jpg" decoding="async" alt="Artwork 2">
+                </div>
+                <div class="gallery-info">
+                    <p class="gallery-category">lorem ipsum</p>
+                    <p class="gallery-desc">lorem ipsum</p>
+                </div>
+            </article>
+
+            <article class="gallery-item">
+                <div class="gallery-image">
+                    <img src="assets/gallery/art3.jpg" decoding="async" loading="lazy" alt="Artwork 3">
+                </div>
+                <div class="gallery-info">
+                    <p class="gallery-category">lorem ipsum</p>
+                    <p class="gallery-desc">lorem ipsum</p>
+                </div>
+            </article>
+
+            <article class="gallery-item">
+                <div class="gallery-image">
+                    <img src="assets/gallery/art4.jpg" decoding="async" loading="lazy" alt="Artwork 4">
+                </div>
+                <div class="gallery-info">
+                    <p class="gallery-category">lorem ipsum</p>
+                    <p class="gallery-desc">lorem ipsum</p>
+                </div>
+            </article>
+        </section>
+
+        <div id="lightbox" class="lightbox">
+            <button class="lightbox-close" aria-label="Close lightbox">x</button>
+            <img alt="" class="lightbox-img" decoding="async">
+        </div>
+    </section>
+<section class="site-section archive-panel" id="section-characters" data-section="characters" aria-label="Characters" hidden>
+    <div class="archive-section-heading"><p>Character archive</p><h2>Characters</h2></div>
+    <p>Character pages live separately in Character Engine.</p>
+    <p><a class="archive-external-link" href="https://github.com/rtrtrtrtrtrtrtrtrtrt33333-oss/CHARACTER-ENGINE" target="_blank" rel="noopener noreferrer">Go to Character Engine &nearr;</a></p>
+</section>
+<section class="site-section archive-panel world-wip-panel" id="section-worlds" data-section="worlds" aria-label="Worlds" hidden>
+    <p>World Engine</p>
+    <h2>WIP</h2>
+    <span>UNDER CONSTRUCTION</span>
+</section>
+<section class="site-section archive-panel" id="section-about" data-section="about" aria-label="About" hidden><div class="archive-section-heading"><h2>About</h2></div><p>This is a personal archive for worlds, art, experiments and everything I make. Feel yourself at home, and thanks for reading this <3 </p>
+
+<img src="" alt="">
+
+</section>
+        </div>
+</main>
+
+</div>
+
+<footer>
+    u scrolled to footer uay
+</footer>
+
+</body>
+</html>
